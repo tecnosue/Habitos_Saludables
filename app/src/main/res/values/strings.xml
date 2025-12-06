@@ -1,3 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Habitos Saludables</string>
+    <string name="beber_agua">Beber agua</string>
+    <string name="aseg_rate_de_beber_al_menos_2_litros_de_agua_al_d_a_para_mantenerte_hidratado">Asegúrate de beber al menos 2 litros de agua al día para mantenerte hidratado.</string>
+    <string name="ejercicio_diario">Ejercicio diario</string>
+    <string name="realiza_al_menos_30_minutos_de_ejercicio_cada_d_a_para_mantenerte_en_forma">Realiza al menos 30 minutos de ejercicio cada día para mantenerte en forma.</string>
+    <string name="meditaci_n">Meditación</string>
+    <string name="dedica_10_minutos_al_d_a_a_la_meditaci_n_para_reducir_el_estr_s_y_mejorar_la_concentraci_n">Dedica 10 minutos al día a la meditación para reducir el estrés y mejorar la concentración.</string>
+    <string name="leer_un_libro">Leer un libro</string>
+    <string name="lee_al_menos_un_libro_al_mes_para_enriquecer_tu_conocimiento_y_estimular_tu_mente">Lee al menos un libro al mes para enriquecer tu conocimiento y estimular tu mente.</string>
+    <string name="dormir_bien">Dormir bien</string>
+    <string name="intenta_dormir_entre_7_y_8_horas_cada_noche_para_mejorar_tu_salud_mental_y_f_sica">Intenta dormir entre 7 y 8 horas cada noche para mejorar tu salud mental y física.</string>
+    <string name="comer_frutas_y_verduras">Comer frutas y verduras</string>
+    <string name="incluye_al_menos_5_porciones_de_frutas_y_verduras_en_tu_dieta_diaria_para_una_alimentaci_n_balanceada">Incluye al menos 5 porciones de frutas y verduras en tu dieta diaria para una alimentación balanceada.</string>
+    <string name="desconectar_de_las_pantallas">Desconectar de las pantallas</string>
+    <string name="t_mate_un_descanso_de_las_pantallas_al_menos_una_hora_antes_de_dormir_para_mejorar_la_calidad_del_sue_o">Tómate un descanso de las pantallas al menos una hora antes de dormir para mejorar la calidad del sueño.</string>
+    <string name="practicar_la_gratitud">Practicar la gratitud</string>
+    <string name="anota_tres_cosas_por_las_que_est_s_agradecido_cada_d_a_para_fomentar_una_mentalidad_positiva">Anota tres cosas por las que estás agradecido cada día para fomentar una mentalidad positiva.</string>
+    <string name="planificar_el_d_a">Planificar el día</string>
+    <string name="dedica_unos_minutos_cada_ma_ana_para_planificar_tus_tareas_y_establecer_prioridades">Dedica unos minutos cada mañana para planificar tus tareas y establecer prioridades.</string>
+    <string name="socializar">Socializar</string>
+    <string name="con_ctate_con_amigos_y_familiares_al_menos_una_vez_a_la_semana_para_fortalecer_tus_relaciones">Conéctate con amigos y familiares al menos una vez a la semana para fortalecer tus relaciones.</string>
+    <string name="definicion_app">Habitos Saludables es una aplicación que te ayudará a llevar un estilo de vida saludable a través del seguimiento de hábitos diarios como la hidratación, la actividad física y el descanso.</string>
+    <string name="logo_de_la_aplicaci_n">Logo de la aplicación</string>
+    <string name="versi_n_1_0_0">Versión: 1.0.0</string>
+    <string name="icono_estilo_de_vida">Icono estilo de vida</string>
+    <string name="animaciondecolor">AnimacionDeColor</string>
+    <string name="volver">Volver</string>
+    <string name="nuevo_h_bito">Nuevo Hábito</string>
+    <string name="t_tulo_del_h_bito">Título del hábito</string>
+    <string name="descripci_n_del_h_bito">Descripción del hábito</string>
+    <string name="operaci_n_cancelada">Operación cancelada</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="h_bito_creado_con_xito">Hábito creado con éxito</string>
+    <string name="guardar">Guardar</string>
+    <string name="men_de_opciones">Menú de opciones</string>
+    <string name="a_adir_nuevo_h_bito">Añadir nuevo hábito</string>
+    <string name="acerca_de">Acerca de</string>
+    <string name="eliminar_seleccionados">Eliminar seleccionados</string>
 </resources>

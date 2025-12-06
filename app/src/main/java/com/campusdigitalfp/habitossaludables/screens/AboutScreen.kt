@@ -16,16 +16,16 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavHostController
 import com.campusdigitalfp.habitossaludables.R
-
-
+import com.campusdigitalfp.habitossaludables.common.BarraSuperiorComun
 
 @Composable
 fun AboutScreen(navController: NavHostController) {
-    Scaffold { paddingValues ->
+    Scaffold (topBar = { BarraSuperiorComun(navController) }) { paddingValues ->
         Column(
             modifier = Modifier
                 .padding(paddingValues)
@@ -34,54 +34,47 @@ fun AboutScreen(navController: NavHostController) {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Top
         ) {
+            // Logo de la aplicación
             Image(
-
                 painter = painterResource(id = R.drawable.estilo_de_vida),
-                contentDescription = "Logo de la aplicación",
+                contentDescription = stringResource(R.string.logo_de_la_aplicaci_n),
                 modifier = Modifier.size(120.dp)
             )
             Spacer(modifier = Modifier.height(16.dp))
-            Text(
-                text = "Hábitos saludables",
-                style = MaterialTheme.typography.titleLarge
 
+            // Nombre de la aplicación
+            Text(
+                text = stringResource(R.string.app_name),
+                style = MaterialTheme.typography.titleLarge
             )
             Spacer(modifier = Modifier.height(8.dp))
+
+            // Versión de la aplicación
             Text(
-                text = "Versión: 1.0.0",
+                text = stringResource(R.string.versi_n_1_0_0),
                 style = MaterialTheme.typography.bodyMedium
             )
             Spacer(modifier = Modifier.height(16.dp))
+
+            // Breve descripción de la aplicación
             Text(
-                text = "Habitos Saludables es una aplicación que te ayudará a llevar un estilo de vida saludable a través del seguimiento de " +
-                        "hábitos diarios co mo la hidratación, la actividad física y el descanso.",
+                text = stringResource(R.string.definicion_app),
                 style = MaterialTheme.typography.bodyMedium,
                 modifier = Modifier.padding(horizontal = 16.dp),
                 textAlign = TextAlign.Justify // Alinea el texto al centro
             )
             Spacer(modifier = Modifier.height(16.dp))
-            Text(
 
-                text = "Desarrollado por Esther Agulló",
+            // Información del equipo de desarrollo
+            Text(
+                text = "Desarrollado por Susana Paracuellos",
                 style = MaterialTheme.typography.bodyMedium
             )
             Spacer(modifier = Modifier.height(16.dp))
 
+            // Botón para volver atrás
             Button(
-                // REEMPLAZAR popBackStack() por navigate() con popUpTo
-                onClick = {
-                    // 1. Navegamos a la ruta "list" (la principal)
-                    navController.navigate("list") {
-
-                        // 2. Usamos popUpTo para eliminar destinos
-                        // Eliminamos todos los destinos hasta "list" (incluido "list" si fuera necesario)
-                        // En este caso, eliminamos la pantalla actual ("about")
-                        // y aseguramos que "list" sea el único destino restante.
-                        popUpTo("list") {
-                            inclusive = false // Mantener "list" en la pila
-                        }
-                    }
-                },
+                onClick = { navController.popBackStack() },
                 modifier = Modifier.padding(vertical = 8.dp)
             ) {
                 Text(text = "Volver")

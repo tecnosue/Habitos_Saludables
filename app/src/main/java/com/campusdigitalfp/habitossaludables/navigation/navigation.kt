@@ -8,6 +8,7 @@ import com.campusdigitalfp.habitossaludables.sampledata.SampleData
 import com.campusdigitalfp.habitossaludables.screens.AboutScreen
 import com.campusdigitalfp.habitossaludables.screens.HabitListScreen
 import com.campusdigitalfp.habitossaludables.screens.HabitScreen
+import com.campusdigitalfp.habitossaludables.screens.NewHabitScreen
 
 
 @Composable
@@ -16,6 +17,7 @@ fun Navigation(){
     NavHost(navController = navController, startDestination = "list") {
         composable("list") { HabitListScreen(navController) }
         composable("about") { AboutScreen(navController) }
+        composable("new") { NewHabitScreen(navController) }
         composable("details/{habitoId}") { backStackEntry ->
             val habitoId = backStackEntry.arguments?.getString("habitoId")?.toIntOrNull()
 
